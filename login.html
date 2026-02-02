@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Login - Student Predictor</title>
+  <link rel="stylesheet" href="static/styles.css" />
+</head>
+<body>
+  <div class="center card login-card">
+    <h1>Student Predictor — Login</h1>
+
+    <div class="form-row">
+      <label>Username</label>
+      <input id="username" placeholder="admin" />
+    </div>
+
+    <div class="form-row">
+      <label>Password</label>
+      <input id="password" type="password" placeholder="1234" />
+    </div>
+
+    <div class="form-row">
+      <button id="loginBtn" class="btn-main">Login</button>
+    </div>
+
+    <p id="msg" class="msg"></p>
+    <p class="notes">Demo credentials: <b>admin</b> / <b>1234</b></p>
+  </div>
+
+<script>
+  // Fixed login: always start on login page
+  document.getElementById('loginBtn').addEventListener('click', function(){
+    const u = document.getElementById('username').value.trim();
+    const p = document.getElementById('password').value.trim();
+    if (u === 'admin' && p === '1234') {
+      // mark logged in
+      localStorage.setItem('logged_in', 'true');
+
+      // initialize sample data if not present
+      if (!localStorage.getItem('students')) {
+        const sample = [
+          {id: 101, name:"Alice", "Internal-1":80,"Internal-2":75,"Internal-3":90,"Assignments":85},
+          {id: 102, name:"Bob", "Internal-1":60,"Internal-2":70,"Internal-3":65,"Assignments":60}
+        ];
+        localStorage.setItem('students', JSON.stringify(sample));
+      }
+
+      // redirect to dashboard after successful login only
+      window.location.href = 'dashboard.html';
+    } else {
+      document.getElementById('msg').innerText = 'Invalid username/password';
+      document.getElementById('msg').style.color = '#ff0040';
+    }
+  });
+
+  // ✅ Removed any auto-redirect to dashboard
+</script>
+</body>
+</html>

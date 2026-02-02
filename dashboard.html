@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Dashboard - Student Predictor</title>
+  <link rel="stylesheet" href="static/styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <h2>Student Performance Dashboard</h2>
+    <div class="top-buttons">
+      <button id="predictAllBtn" class="btn-main">Predict All</button>
+      <button id="refreshBtn" class="btn-main">Refresh</button>
+      <button id="downloadBtn" class="btn-main">Download CSV</button>
+      <button id="logoutBtn" class="btn-logout">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <section class="card">
+      <h3>Add Student</h3>
+      <div class="form-row-inline">
+        <input id="newId" placeholder="Student ID" type="number" />
+        <input id="newName" placeholder="Name" />
+        <input id="newI1" type="number" placeholder="Internal-1" />
+        <input id="newI2" type="number" placeholder="Internal-2" />
+        <input id="newI3" type="number" placeholder="Internal-3" />
+        <input id="newAssign" type="number" placeholder="Assignments" />
+        <button id="addBtn" class="btn-main">Add</button>
+      </div>
+
+      <!-- CSV Upload Section -->
+      <div style="margin-top:10px;">
+        <input type="file" id="csvFile" accept=".csv" />
+        <button id="uploadCSVBtn" class="btn-main">Upload CSV</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Students</h3>
+      <table id="studentTable">
+        <thead>
+          <tr>
+            <th>ID</th><th>Name</th><th>I1</th><th>I2</th><th>I3</th><th>Assignments</th>
+            <th>Final Score</th><th>Outcome</th><th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </div>
+
+<script src="static/script.js"></script>
+</body>
+</html>

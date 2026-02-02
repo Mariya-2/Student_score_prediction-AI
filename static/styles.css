@@ -1,0 +1,160 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ffc1e3, #e0bbff);
+  color: #333;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+/* Topbar */
+.topbar {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffdeeb;
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.topbar h2 {
+  color: #6b2c91;
+  margin: 0;
+}
+
+.top-buttons button {
+  margin-left: 10px;
+}
+
+/* Buttons */
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-main {
+  background: #ff92c2;
+  color: #fff;
+}
+
+.btn-main:hover {
+  background: #ff6fa3;
+}
+
+.btn-delete {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+.btn-delete:hover {
+  background: #ff3b3b;
+}
+
+.btn-logout {
+  background: #b78bff;
+  color: #fff;
+}
+
+.btn-logout:hover {
+  background: #925aff;
+}
+
+/* Cards */
+.card {
+  background: #fff0f8;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Form rows */
+.form-row, .form-row-inline {
+  margin-bottom: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.form-row-inline input {
+  flex: 1;
+  min-width: 100px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Inputs */
+input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: #fff5ff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #e0bbff;
+}
+
+th {
+  background: #e0bbff;
+  color: #6b2c91;
+}
+
+tr:nth-child(even) {
+  background: #ffe6fa;
+}
+
+tr:hover {
+  background: #ffd9f7;
+}
+
+/* Login card */
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.login-container, .dashboard {
+  background: #fff0f8;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Messages */
+.msg {
+  color: #e53e3e;
+  margin-top: 10px;
+}
+
+.notes {
+  font-size: 0.9em;
+  color: #333;
+}
